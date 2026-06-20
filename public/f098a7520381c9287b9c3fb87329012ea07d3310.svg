@@ -1,0 +1,19 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 35.6 35.6" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 1958">
+<g id="Rectangle 975" filter="url(#filter0_f_2002_26)">
+<rect x="0.3" y="0.3" width="35" height="35" rx="10" fill="url(#paint0_linear_2002_26)"/>
+</g>
+<path id="Vector" d="M9.87969 20.8296C11.0959 20.8296 12.2726 20.6504 13.3702 20.3277C13.7162 20.2201 14.1019 20.3008 14.3689 20.5428L15.9213 22.3086C18.7196 21.0985 21.3399 18.8129 22.7341 16.1866L20.806 14.6987C20.539 14.4477 20.4599 14.0981 20.5686 13.7844C20.9345 12.7895 21.1224 11.7228 21.1224 10.6203C21.1224 10.1363 21.5673 9.73295 22.1013 9.73295H25.5225C26.0565 9.73295 26.6992 9.94807 26.6992 10.6203C26.6992 18.9473 19.0558 25.867 9.87969 25.867C9.17764 25.867 8.90078 25.3024 8.90078 24.8094V21.717C8.90078 21.233 9.34574 20.8296 9.87969 20.8296Z" fill="var(--fill-0, #FAFAFA)"/>
+</g>
+<defs>
+<filter id="filter0_f_2002_26" x="0" y="0" width="35.6" height="35.6" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="0.15" result="effect1_foregroundBlur_2002_26"/>
+</filter>
+<linearGradient id="paint0_linear_2002_26" x1="-6.36847" y1="17.8" x2="38.4862" y2="5.31371" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5DFFFF"/>
+<stop offset="1" stop-color="#AE0CA7"/>
+</linearGradient>
+</defs>
+</svg>
